@@ -1,0 +1,14 @@
+{
+  "name": "qampus",
+  "version": "1.0.0",
+  "description": "Qampus — ERP of Malla Reddy Vishwavidyapeeth (React + Node.js)",
+  "type": "module",
+  "main": "server/index.js",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev:api": "node --watch server/index.js",
+    "build": "node scripts/build-client.mjs",
+    "test": "node scripts/smoke-test.mjs"
+  }
+}

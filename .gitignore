@@ -1,0 +1,7 @@
+node_modules/
+client/node_modules/
+.env
+server/data/*.json
+server/data/*.bak
+server/data/*.tmp
+*.log
